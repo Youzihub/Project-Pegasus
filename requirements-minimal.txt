@@ -1,0 +1,18 @@
+# 简化版依赖文件（不含验证码识别功能）
+# 适用于: 快速测试、CI/CD 环境、不需要验证码识别的场景
+
+# GUI Framework
+PyQt5==5.15.10
+
+# Data Validation
+pydantic==2.8.2
+email-validator
+
+# Date and Time Handling
+python-dateutil==2.8.2
+
+# Excel Processing
+openpyxl==3.1.2
+
+# Browser Automation
+playwright==1.48.0
